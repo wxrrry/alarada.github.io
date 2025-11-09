@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Профиль - Alarada Fantasy</title>
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/animations.css">
+    <link rel="stylesheet" href="styles/pages.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="images/logo.png" alt="Alarada Fantasy" class="logo-img">
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="profile.html" class="active">Профиль</a></li>
+                <li><a href="wiki.html">Википедия</a></li>
+                <li><a href="shop.html">Магазин</a></li>
+                <li><a href="rules.html">Правила</a></li>
+                <li><a href="about.html">О проекте</a></li>
+                <li><a href="updates.html">Обновления</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <section class="page-header-redesigned">
+            <h1 class="page-title-redesigned">Профиль игрока</h1>
+            <p class="page-subtitle-redesigned">Управляйте своим аккаунтом и просматривайте статистику</p>
+        </section>
+
+        <div class="profile-container-redesigned">
+            <div class="auth-section-redesigned">
+                <div class="auth-card-redesigned">
+                    <div class="auth-header-redesigned">
+                        <div class="auth-icon-redesigned">🔐</div>
+                        <h2 class="auth-title-redesigned">Вход в систему</h2>
+                    </div>
+                    <form id="loginForm" class="auth-form-redesigned">
+                        <div class="form-group-redesigned">
+                            <label for="username" class="form-label-redesigned">Имя пользователя</label>
+                            <input type="text" id="username" name="username" class="form-input-redesigned" required>
+                        </div>
+                        <div class="form-group-redesigned">
+                            <label for="password" class="form-label-redesigned">Пароль</label>
+                            <input type="password" id="password" name="password" class="form-input-redesigned" required>
+                        </div>
+                        <button type="submit" class="auth-button-redesigned">
+                            <span class="btn-icon">🚀</span>
+                            <span class="btn-text">Войти</span>
+                        </button>
+                    </form>
+                    <p class="auth-link-redesigned">Нет аккаунта? <a href="#" class="auth-link-text">Зарегистрироваться</a></p>
+                    <div class="test-accounts-hint">
+                        <p class="hint-title">💡 Тестовые аккаунты:</p>
+                        <ul class="hint-list">
+                            <li><strong>admin</strong> / admin123</li>
+                            <li><strong>player1</strong> / player1</li>
+                            <li><strong>elf</strong> / elf123</li>
+                            <li><strong>orc</strong> / orc123</li>
+                            <li><strong>undead</strong> / undead123</li>
+                            <li><strong>alfei</strong> / alfei123</li>
+                            <li><strong>test</strong> / test</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="stats-section-redesigned" id="statsSection" style="display: none;">
+                <div class="profile-header-section">
+                    <div class="profile-welcome">
+                        <h2 class="profile-username" id="profileUsername">Игрок</h2>
+                        <p class="profile-subtitle">Добро пожаловать в ваш профиль</p>
+                    </div>
+                    <button class="logout-button-redesigned" onclick="logout()">
+                        <span class="btn-icon">🚪</span>
+                        <span class="btn-text">Выйти</span>
+                    </button>
+                </div>
+
+                <div class="stats-grid-redesigned">
+                    <div class="stat-card-redesigned-profile">
+                        <div class="stat-icon-wrapper-redesigned">
+                            <div class="stat-icon-redesigned-profile">⏱️</div>
+                        </div>
+                        <div class="stat-content-redesigned">
+                            <h3 class="stat-title-redesigned">Время игры</h3>
+                            <p class="stat-value-redesigned-profile">0 часов</p>
+                        </div>
+                    </div>
+                    <div class="stat-card-redesigned-profile">
+                        <div class="stat-icon-wrapper-redesigned">
+                            <div class="stat-icon-redesigned-profile">💰</div>
+                        </div>
+                        <div class="stat-content-redesigned">
+                            <h3 class="stat-title-redesigned">Баланс</h3>
+                            <p class="stat-value-redesigned-profile">0 монет</p>
+                        </div>
+                    </div>
+                    <div class="stat-card-redesigned-profile">
+                        <div class="stat-icon-wrapper-redesigned">
+                            <div class="stat-icon-redesigned-profile">🏆</div>
+                        </div>
+                        <div class="stat-content-redesigned">
+                            <h3 class="stat-title-redesigned">Уровень</h3>
+                            <p class="stat-value-redesigned-profile">1</p>
+                        </div>
+                    </div>
+                    <div class="stat-card-redesigned-profile">
+                        <div class="stat-icon-wrapper-redesigned">
+                            <div class="stat-icon-redesigned-profile">🎯</div>
+                        </div>
+                        <div class="stat-content-redesigned">
+                            <h3 class="stat-title-redesigned">Достижения</h3>
+                            <p class="stat-value-redesigned-profile">0</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="player-info-redesigned">
+                    <div class="player-info-header-redesigned">
+                        <h2 class="player-info-title-redesigned">Информация о персонаже</h2>
+                    </div>
+                    <div class="info-grid-redesigned">
+                        <div class="info-item-redesigned">
+                            <span class="info-label-redesigned">Раса:</span>
+                            <span class="info-value-redesigned">Не выбрана</span>
+                        </div>
+                        <div class="info-item-redesigned">
+                            <span class="info-label-redesigned">Город:</span>
+                            <span class="info-value-redesigned">Не состоит</span>
+                        </div>
+                        <div class="info-item-redesigned">
+                            <span class="info-label-redesigned">Фракция:</span>
+                            <span class="info-value-redesigned">Нейтральная</span>
+                        </div>
+                        <div class="info-item-redesigned">
+                            <span class="info-label-redesigned">Последний вход:</span>
+                            <span class="info-value-redesigned">Никогда</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 Alarada Fantasy. Все права защищены.</p>
+            <div class="footer-links">
+                <a href="https://discord.gg/JzyHKYUdXB" target="_blank" rel="noopener noreferrer">Discord</a>
+                <a href="https://vk.com/alaradafantasy" target="_blank" rel="noopener noreferrer">VK</a>
+                <a href="https://t.me/alaradafantasy" target="_blank" rel="noopener noreferrer">Telegram</a>
+            </div>
+            <div class="footer-credits">
+                <div class="footer-credits-text">
+                    <span>A digital piece by ESLL</span>
+                    <span>\\ embrasser sous la lune</span>
+                </div>
+                <a href="https://wxrry.su" target="_blank" rel="noopener noreferrer">
+                    <img src="https://wxrry.su/logo.png" alt="ESLL Logo" class="footer-logo" onerror="this.style.display='none'">
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+    <script src="scripts/profile.js"></script>
+</body>
+</html>
+

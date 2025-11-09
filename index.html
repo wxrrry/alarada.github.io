@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alarada Fantasy - Революционный Minecraft-сервер</title>
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/animations.css">
+</head>
+<body>
+    <!-- Навигационная панель -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="images/logo.png" alt="Alarada Fantasy" class="logo-img">
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active">Главная</a></li>
+                <li><a href="profile.html">Профиль</a></li>
+                <li><a href="wiki.html">Википедия</a></li>
+                <li><a href="shop.html">Магазин</a></li>
+                <li><a href="rules.html">Правила</a></li>
+                <li><a href="about.html">О проекте</a></li>
+                <li><a href="updates.html">Обновления</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Главная страница -->
+    <main class="main-content">
+        <!-- Hero секция -->
+        <section class="hero-section-redesigned">
+            <div class="hero-background-redesigned">
+                <div class="hero-particles-redesigned"></div>
+                <div class="hero-gradient-orb hero-orb-1"></div>
+                <div class="hero-gradient-orb hero-orb-2"></div>
+                <div class="hero-gradient-orb hero-orb-3"></div>
+            </div>
+            <div class="hero-container-redesigned">
+                <div class="hero-content-redesigned">
+                    <div class="hero-badge-redesigned">
+                        <span class="badge-icon">✨</span>
+                        <span class="badge-text">Новый сезон уже начался</span>
+                    </div>
+                    <h1 class="hero-title-redesigned">
+                        <span class="hero-title-greeting">Добро пожаловать в</span>
+                        <span class="hero-title-brand">Alarada Fantasy</span>
+                    </h1>
+                    <p class="hero-description-redesigned">
+                        Погрузитесь в эпическое фэнтезийное приключение, где каждая деталь создана с любовью. 
+                        Уникальные механики, захватывающие квесты и безграничные возможности ждут вас!
+                    </p>
+                    <div class="hero-actions-redesigned">
+                        <button class="hero-btn-main" onclick="copyIP()">
+                            <span class="btn-icon">🎮</span>
+                            <span class="btn-text">Играть сейчас</span>
+                            <span class="btn-arrow">→</span>
+                        </button>
+                        <a href="wiki.html" class="hero-btn-alt">
+                            <span class="btn-icon">📚</span>
+                            <span class="btn-text">Узнать больше</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-stats-redesigned">
+                    <div class="stat-card-redesigned">
+                        <div class="stat-icon-redesigned">📦</div>
+                        <div class="stat-content">
+                            <div class="stat-value-redesigned">1.21.4</div>
+                            <div class="stat-label-redesigned">Версия</div>
+                        </div>
+                    </div>
+                    <div class="stat-card-redesigned">
+                        <div class="stat-icon-redesigned">🌐</div>
+                        <div class="stat-content">
+                            <div class="stat-value-redesigned" id="ipAddress" data-ip="mc.alarada-fantasy.ru">mc.alarada-fantasy.ru</div>
+                            <div class="stat-label-redesigned">IP-адрес</div>
+                        </div>
+                    </div>
+                    <div class="stat-card-redesigned">
+                        <div class="stat-icon-redesigned">⚡</div>
+                        <div class="stat-content">
+                            <div class="stat-value-redesigned">24/7</div>
+                            <div class="stat-label-redesigned">Онлайн</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Блок с маскотом -->
+        <section class="mascot-section-redesigned">
+            <div class="mascot-wrapper-redesigned">
+                <div class="mascot-visual-redesigned">
+                    <div class="mascot-glow-redesigned"></div>
+                    <div class="mascot-frame-redesigned">
+                        <img src="images/mascot.png" alt="Тенталарад" class="mascot-image-redesigned mascot-image-1" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <img src="images/mascot2.png" alt="Тенталарад" class="mascot-image-redesigned mascot-image-2" onerror="this.style.display='none';">
+                        <div class="mascot-fallback-redesigned" style="display: none;">🐙</div>
+                    </div>
+                </div>
+                <div class="mascot-content-redesigned">
+                    <div class="mascot-header-redesigned">
+                        <div class="mascot-badge-redesigned">
+                            <span>👋</span>
+                            <span>Встречайте</span>
+                        </div>
+                        <h2 class="mascot-title-redesigned">Тенталарад</h2>
+                    </div>
+                    <p class="mascot-text-redesigned">
+                        Добро пожаловать в мир <strong>Alarada Fantasy</strong>! Я Тенталарад, ваш проводник в этом удивительном фэнтезийном приключении. 
+                        Здесь каждый день полон открытий, а каждая встреча может изменить вашу судьбу. 
+                        Присоединяйтесь к нашему сообществу и станьте частью легенды!
+                    </p>
+                    <div class="mascot-highlights-redesigned">
+                        <div class="highlight-item-redesigned">
+                            <div class="highlight-icon-redesigned">⚡</div>
+                            <span class="highlight-text-redesigned">Уникальные механики</span>
+                        </div>
+                        <div class="highlight-item-redesigned">
+                            <div class="highlight-icon-redesigned">🎯</div>
+                            <span class="highlight-text-redesigned">Эпические квесты</span>
+                        </div>
+                        <div class="highlight-item-redesigned">
+                            <div class="highlight-icon-redesigned">🌟</div>
+                            <span class="highlight-text-redesigned">Активное сообщество</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Особенности сервера -->
+        <section class="features-section-redesigned">
+            <div class="features-header-redesigned">
+                <div class="features-badge-redesigned">
+                    <span class="badge-icon">🚀</span>
+                    <span class="badge-text">Возможности</span>
+                </div>
+                <h2 class="features-title-redesigned">Что делает нас особенными</h2>
+                <p class="features-subtitle-redesigned">Каждая механика проработана до мельчайших деталей для максимального погружения</p>
+            </div>
+            <div class="features-grid-redesigned">
+                <div class="feature-card-redesigned">
+                    <div class="feature-icon-container-redesigned">
+                        <div class="feature-icon-redesigned">👥</div>
+                    </div>
+                    <div class="feature-content-redesigned">
+                        <h3 class="feature-title-redesigned">Проработанные расы</h3>
+                        <p class="feature-description-redesigned">Выберите свою расу и откройте уникальные способности и возможности, которые изменят ваш игровой опыт</p>
+                    </div>
+                </div>
+                <div class="feature-card-redesigned">
+                    <div class="feature-icon-container-redesigned">
+                        <div class="feature-icon-redesigned">🔫</div>
+                    </div>
+                    <div class="feature-content-redesigned">
+                        <h3 class="feature-title-redesigned">Огнестрельное оружие</h3>
+                        <p class="feature-description-redesigned">Современные боевые системы с реалистичной механикой стрельбы и тактическими возможностями</p>
+                    </div>
+                </div>
+                <div class="feature-card-redesigned">
+                    <div class="feature-icon-container-redesigned">
+                        <div class="feature-icon-redesigned">⚔️</div>
+                    </div>
+                    <div class="feature-content-redesigned">
+                        <h3 class="feature-title-redesigned">Система войн</h3>
+                        <p class="feature-description-redesigned">Эпические сражения между фракциями за контроль над территориями и ресурсами</p>
+                    </div>
+                </div>
+                <div class="feature-card-redesigned">
+                    <div class="feature-icon-container-redesigned">
+                        <div class="feature-icon-redesigned">🏰</div>
+                    </div>
+                    <div class="feature-content-redesigned">
+                        <h3 class="feature-title-redesigned">Свободное развитие</h3>
+                        <p class="feature-description-redesigned">Создавайте свои города и империи, развивайте экономику и стройте великие цивилизации</p>
+                    </div>
+                </div>
+                <div class="feature-card-redesigned">
+                    <div class="feature-icon-container-redesigned">
+                        <div class="feature-icon-redesigned">🐾</div>
+                    </div>
+                    <div class="feature-content-redesigned">
+                        <h3 class="feature-title-redesigned">Питомцы-компаньоны</h3>
+                        <p class="feature-description-redesigned">Верные спутники, которые помогут вам в приключениях и станут вашими надежными союзниками</p>
+                    </div>
+                </div>
+                <div class="feature-card-redesigned">
+                    <div class="feature-icon-container-redesigned">
+                        <div class="feature-icon-redesigned">🌾</div>
+                    </div>
+                    <div class="feature-content-redesigned">
+                        <h3 class="feature-title-redesigned">Продвинутая агрономия</h3>
+                        <p class="feature-description-redesigned">Реалистичная система выращивания растений и рыбалки с учетом времен года</p>
+                    </div>
+                </div>
+                <div class="feature-card-redesigned">
+                    <div class="feature-icon-container-redesigned">
+                        <div class="feature-icon-redesigned">🍺</div>
+                    </div>
+                    <div class="feature-content-redesigned">
+                        <h3 class="feature-title-redesigned">Гегемон в мире Brewery</h3>
+                        <p class="feature-description-redesigned">Лучшая реализация пивоварения и алхимии в Minecraft с уникальными рецептами</p>
+                    </div>
+                </div>
+                <div class="feature-card-redesigned">
+                    <div class="feature-icon-container-redesigned">
+                        <div class="feature-icon-redesigned">🤖</div>
+                    </div>
+                    <div class="feature-content-redesigned">
+                        <h3 class="feature-title-redesigned">Десяток NPC</h3>
+                        <p class="feature-description-redesigned">Живые персонажи с уникальными характерами, квестами и интерактивными диалогами</p>
+                    </div>
+                </div>
+                <div class="feature-card-redesigned">
+                    <div class="feature-icon-container-redesigned">
+                        <div class="feature-icon-redesigned">🎉</div>
+                    </div>
+                    <div class="feature-content-redesigned">
+                        <h3 class="feature-title-redesigned">Регулярные ивенты</h3>
+                        <p class="feature-description-redesigned">Постоянные события, турниры и специальные активности для всего сообщества</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Призыв к действию -->
+        <section class="cta-section-redesigned">
+            <div class="cta-background-redesigned"></div>
+            <div class="cta-content-redesigned">
+                <h2 class="cta-title-redesigned">Готовы начать приключение?</h2>
+                <p class="cta-subtitle-redesigned">Присоединяйтесь к серверу прямо сейчас и станьте частью легенды Alarada Fantasy!</p>
+                <button class="cta-button-redesigned" onclick="copyIP()">
+                    <span class="cta-icon-redesigned">🎮</span>
+                    <span class="cta-text-redesigned">Подключиться к серверу</span>
+                    <span class="cta-arrow-redesigned">→</span>
+                </button>
+                <div class="cta-links-redesigned">
+                    <a href="wiki.html" class="cta-link-redesigned">
+                        <span class="link-icon">📖</span>
+                        <span class="link-text">Изучить википедию</span>
+                    </a>
+                    <a href="rules.html" class="cta-link-redesigned">
+                        <span class="link-icon">📋</span>
+                        <span class="link-text">Прочитать правила</span>
+                    </a>
+                    <a href="shop.html" class="cta-link-redesigned">
+                        <span class="link-icon">🛒</span>
+                        <span class="link-text">Посетить магазин</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 Alarada Fantasy. Все права защищены.</p>
+            <div class="footer-links">
+                <a href="https://discord.gg/JzyHKYUdXB" target="_blank" rel="noopener noreferrer">Discord</a>
+                <a href="https://vk.com/alaradafantasy" target="_blank" rel="noopener noreferrer">VK</a>
+                <a href="https://t.me/alaradafantasy" target="_blank" rel="noopener noreferrer">Telegram</a>
+            </div>
+            <div class="footer-credits">
+                <div class="footer-credits-text">
+                    <span>A digital piece by ESLL</span>
+                    <span>\\ embrasser sous la lune</span>
+                </div>
+                <a href="https://wxrry.su" target="_blank" rel="noopener noreferrer">
+                    <img src="https://wxrry.su/logo.png" alt="ESLL Logo" class="footer-logo" onerror="this.style.display='none'">
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>
+

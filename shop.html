@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Игровой магазин - Alarada Fantasy</title>
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/animations.css">
+    <link rel="stylesheet" href="styles/pages.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="images/logo.png" alt="Alarada Fantasy" class="logo-img">
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="profile.html">Профиль</a></li>
+                <li><a href="wiki.html">Википедия</a></li>
+                <li><a href="shop.html" class="active">Магазин</a></li>
+                <li><a href="rules.html">Правила</a></li>
+                <li><a href="about.html">О проекте</a></li>
+                <li><a href="updates.html">Обновления</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <section class="page-header-redesigned">
+            <h1 class="page-title-redesigned">Игровой магазин</h1>
+            <p class="page-subtitle-redesigned">Приобретайте внутриигровые предметы и привилегии</p>
+        </section>
+
+        <div class="shop-container-redesigned">
+            <div class="shop-categories-redesigned">
+                <button class="category-btn-redesigned active" data-category="all">
+                    <span class="category-icon">🛍️</span>
+                    <span class="category-text">Все товары</span>
+                </button>
+                <button class="category-btn-redesigned" data-category="privileges">
+                    <span class="category-icon">👑</span>
+                    <span class="category-text">Привилегии</span>
+                </button>
+                <button class="category-btn-redesigned" data-category="items">
+                    <span class="category-icon">⚔️</span>
+                    <span class="category-text">Предметы</span>
+                </button>
+                <button class="category-btn-redesigned" data-category="currency">
+                    <span class="category-icon">💰</span>
+                    <span class="category-text">Валюта</span>
+                </button>
+                <button class="category-btn-redesigned" data-category="cosmetic">
+                    <span class="category-icon">✨</span>
+                    <span class="category-text">Косметика</span>
+                </button>
+            </div>
+
+        <div class="shop-items-grid-redesigned">
+            <div class="shop-item-redesigned" data-category="privileges">
+                <div class="item-icon-container-redesigned">
+                    <div class="item-icon-redesigned">👑</div>
+                </div>
+                <div class="item-content-redesigned">
+                    <h3 class="item-title-redesigned">VIP</h3>
+                    <p class="item-description-redesigned">Базовая привилегия с дополнительными возможностями</p>
+                    <div class="item-price-redesigned">299 ₽</div>
+                    <button class="buy-btn-redesigned">
+                        <span class="buy-icon">🛒</span>
+                        <span class="buy-text">Купить</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="shop-item-redesigned" data-category="privileges">
+                <div class="item-icon-container-redesigned">
+                    <div class="item-icon-redesigned">💎</div>
+                </div>
+                <div class="item-content-redesigned">
+                    <h3 class="item-title-redesigned">Premium</h3>
+                    <p class="item-description-redesigned">Расширенная привилегия с эксклюзивными функциями</p>
+                    <div class="item-price-redesigned">599 ₽</div>
+                    <button class="buy-btn-redesigned">
+                        <span class="buy-icon">🛒</span>
+                        <span class="buy-text">Купить</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="shop-item-redesigned" data-category="privileges">
+                <div class="item-icon-container-redesigned">
+                    <div class="item-icon-redesigned">🌟</div>
+                </div>
+                <div class="item-content-redesigned">
+                    <h3 class="item-title-redesigned">Legend</h3>
+                    <p class="item-description-redesigned">Максимальная привилегия со всеми преимуществами</p>
+                    <div class="item-price-redesigned">999 ₽</div>
+                    <button class="buy-btn-redesigned">
+                        <span class="buy-icon">🛒</span>
+                        <span class="buy-text">Купить</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="shop-item-redesigned" data-category="currency">
+                <div class="item-icon-container-redesigned">
+                    <div class="item-icon-redesigned">💰</div>
+                </div>
+                <div class="item-content-redesigned">
+                    <h3 class="item-title-redesigned">1000 монет</h3>
+                    <p class="item-description-redesigned">Внутриигровая валюта для покупок</p>
+                    <div class="item-price-redesigned">99 ₽</div>
+                    <button class="buy-btn-redesigned">
+                        <span class="buy-icon">🛒</span>
+                        <span class="buy-text">Купить</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="shop-item-redesigned" data-category="currency">
+                <div class="item-icon-container-redesigned">
+                    <div class="item-icon-redesigned">💰</div>
+                </div>
+                <div class="item-content-redesigned">
+                    <h3 class="item-title-redesigned">5000 монет</h3>
+                    <p class="item-description-redesigned">Внутриигровая валюта (бонус +500)</p>
+                    <div class="item-price-redesigned">399 ₽</div>
+                    <button class="buy-btn-redesigned">
+                        <span class="buy-icon">🛒</span>
+                        <span class="buy-text">Купить</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="shop-item-redesigned" data-category="currency">
+                <div class="item-icon-container-redesigned">
+                    <div class="item-icon-redesigned">💰</div>
+                </div>
+                <div class="item-content-redesigned">
+                    <h3 class="item-title-redesigned">10000 монет</h3>
+                    <p class="item-description-redesigned">Внутриигровая валюта (бонус +2000)</p>
+                    <div class="item-price-redesigned">699 ₽</div>
+                    <button class="buy-btn-redesigned">
+                        <span class="buy-icon">🛒</span>
+                        <span class="buy-text">Купить</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="shop-item-redesigned" data-category="items">
+                <div class="item-icon-container-redesigned">
+                    <div class="item-icon-redesigned">⚔️</div>
+                </div>
+                <div class="item-content-redesigned">
+                    <h3 class="item-title-redesigned">Набор оружия</h3>
+                    <p class="item-description-redesigned">Эксклюзивное оружие для начала приключений</p>
+                    <div class="item-price-redesigned">199 ₽</div>
+                    <button class="buy-btn-redesigned">
+                        <span class="buy-icon">🛒</span>
+                        <span class="buy-text">Купить</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="shop-item-redesigned" data-category="items">
+                <div class="item-icon-container-redesigned">
+                    <div class="item-icon-redesigned">🛡️</div>
+                </div>
+                <div class="item-content-redesigned">
+                    <h3 class="item-title-redesigned">Набор брони</h3>
+                    <p class="item-description-redesigned">Защитное снаряжение высокого качества</p>
+                    <div class="item-price-redesigned">199 ₽</div>
+                    <button class="buy-btn-redesigned">
+                        <span class="buy-icon">🛒</span>
+                        <span class="buy-text">Купить</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="shop-item-redesigned" data-category="cosmetic">
+                <div class="item-icon-container-redesigned">
+                    <div class="item-icon-redesigned">🎨</div>
+                </div>
+                <div class="item-content-redesigned">
+                    <h3 class="item-title-redesigned">Эксклюзивный скин</h3>
+                    <p class="item-description-redesigned">Уникальный скин для вашего персонажа</p>
+                    <div class="item-price-redesigned">149 ₽</div>
+                    <button class="buy-btn-redesigned">
+                        <span class="buy-icon">🛒</span>
+                        <span class="buy-text">Купить</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="shop-item-redesigned" data-category="cosmetic">
+                <div class="item-icon-container-redesigned">
+                    <div class="item-icon-redesigned">✨</div>
+                </div>
+                <div class="item-content-redesigned">
+                    <h3 class="item-title-redesigned">Эффекты частиц</h3>
+                    <p class="item-description-redesigned">Красивые эффекты вокруг персонажа</p>
+                    <div class="item-price-redesigned">99 ₽</div>
+                    <button class="buy-btn-redesigned">
+                        <span class="buy-icon">🛒</span>
+                        <span class="buy-text">Купить</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="shop-item-redesigned" data-category="items">
+                <div class="item-icon-container-redesigned">
+                    <div class="item-icon-redesigned">🏠</div>
+                </div>
+                <div class="item-content-redesigned">
+                    <h3 class="item-title-redesigned">Готовый дом</h3>
+                    <p class="item-description-redesigned">Красивый дом для комфортной игры</p>
+                    <div class="item-price-redesigned">299 ₽</div>
+                    <button class="buy-btn-redesigned">
+                        <span class="buy-icon">🛒</span>
+                        <span class="buy-text">Купить</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="shop-item-redesigned" data-category="items">
+                <div class="item-icon-container-redesigned">
+                    <div class="item-icon-redesigned">🐾</div>
+                </div>
+                <div class="item-content-redesigned">
+                    <h3 class="item-title-redesigned">Редкий питомец</h3>
+                    <p class="item-description-redesigned">Эксклюзивный компаньон с уникальными способностями</p>
+                    <div class="item-price-redesigned">249 ₽</div>
+                    <button class="buy-btn-redesigned">
+                        <span class="buy-icon">🛒</span>
+                        <span class="buy-text">Купить</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 Alarada Fantasy. Все права защищены.</p>
+            <div class="footer-links">
+                <a href="https://discord.gg/JzyHKYUdXB" target="_blank" rel="noopener noreferrer">Discord</a>
+                <a href="https://vk.com/alaradafantasy" target="_blank" rel="noopener noreferrer">VK</a>
+                <a href="https://t.me/alaradafantasy" target="_blank" rel="noopener noreferrer">Telegram</a>
+            </div>
+            <div class="footer-credits">
+                <div class="footer-credits-text">
+                    <span>A digital piece by ESLL</span>
+                    <span>\\ embrasser sous la lune</span>
+                </div>
+                <a href="https://wxrry.su" target="_blank" rel="noopener noreferrer">
+                    <img src="https://wxrry.su/logo.png" alt="ESLL Logo" class="footer-logo" onerror="this.style.display='none'">
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+    <script src="scripts/shop.js"></script>
+</body>
+</html>
+

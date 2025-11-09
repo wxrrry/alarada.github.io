@@ -1,0 +1,63 @@
+/* Дополнительные анимации */
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+@keyframes pulse {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.7;
+    }
+}
+
+@keyframes glow {
+    0%, 100% {
+        box-shadow: 0 0 20px rgba(255, 215, 0, 0.4);
+    }
+    50% {
+        box-shadow: 0 0 40px rgba(255, 215, 0, 0.8);
+    }
+}
+
+.mascot-placeholder {
+    animation: float 3s ease-in-out infinite;
+}
+
+.feature-card:hover .feature-icon {
+    animation: pulse 1s ease-in-out infinite;
+    transform: scale(1.2);
+}
+
+.info-card:hover .info-icon {
+    animation: float 2s ease-in-out infinite;
+}
+
+/* Параллакс эффекты */
+.hero-section {
+    transform: translateZ(0);
+}
+
+.features-section {
+    transform: translateZ(0);
+}
+
+/* Плавные переходы для всех интерактивных элементов */
+a, button, .info-card, .feature-card {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Эффект свечения при наведении */
+.nav-menu a:hover,
+.cta-button:hover,
+.copy-btn:hover {
+    filter: drop-shadow(0 0 8px currentColor);
+}
+
+
